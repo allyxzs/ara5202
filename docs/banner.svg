@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="ARA 5202 Chronicler Selective Collection">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#365314"/><stop offset="1" stop-color="#134e4a"/></linearGradient></defs>
+  <rect width="1200" height="320" rx="28" fill="url(#g)"/>
+  <circle cx="1050" cy="60" r="130" fill="#bef264" opacity="0.18"/><circle cx="90" cy="300" r="110" fill="#99f6e4" opacity="0.16"/>
+  <text x="70" y="135" font-family="system-ui, sans-serif" font-size="84" font-weight="700" fill="#ffffff">ARA 5202</text>
+  <text x="74" y="205" font-family="system-ui, sans-serif" font-size="42" fill="#ecfccb">Chronicler · Selective Collection</text>
+  <text x="74" y="260" font-family="system-ui, sans-serif" font-size="28" fill="#ccfbf1">Crystal core · local-first · EN / PT / ES</text>
+</svg>
